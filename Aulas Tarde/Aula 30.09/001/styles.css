@@ -1,0 +1,43 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: rgb(144, 101, 188);
+}
+
+h1 {
+    text-align: center;
+    padding: 30px;
+}
+
+#container {
+    text-align: center;
+}
+
+.conteudo {
+    background: aliceblue;
+    margin-right: 200px;
+    margin-left: 200px;
+    padding: 25px;
+}
+
+.input {
+    margin-bottom: 10px;
+}
+
+.btn-saudar {
+    margin: 15px;
+    padding: 5px;
+    border-radius: 10px;
+    cursor: pointer;
+    background-color: rgb(144, 101, 188);
+    color: aliceblue;
+    border: none;
+}
+
+.btn-saudar:hover {
+    color: rgb(34, 24, 45);
+}
